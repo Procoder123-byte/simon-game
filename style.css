@@ -1,0 +1,49 @@
+.main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.btn-container div {
+    height: 100px;
+    width: 100px;
+    border: 6px solid black;
+    border-radius: 22px;
+    margin: 13px;
+}
+
+.btn-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.red {
+    background-color: red;
+}
+
+.green {
+    background-color: green;
+}
+
+.blue {
+    background-color: blue;
+}
+
+.orange {
+    background-color: orange;
+}
+
+.flash {
+    background-color: white;
+}
+
+.userFlash {
+    background-color: white;
+}
+
+p{
+    padding: 0;
+    margin-bottom:0 ;
+    font-weight: bolder;
+}
